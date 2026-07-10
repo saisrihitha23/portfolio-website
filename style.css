@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #f6f7fb;
+  color: #222;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ---------- HERO ---------- */
+
+.hero {
+  background: linear-gradient(135deg, #4c6ef5, #5f9eff);
+  color: #fff;
+  padding: 80px 0;
+}
+
+.hero-content {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+}
+
+/* ---------- SECTIONS ---------- */
+
+.section {
+  padding: 60px 0;
+}
+
+.alt {
+  background: #ffffff;
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  opacity: 0.9;
+  margin-bottom: 12px;
+}
+
+/* ---------- GRID LAYOUTS ---------- */
+
+.grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.two-col {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.three-col {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+/* ---------- CARDS ---------- */
+
+.card {
+  background: #f1f3ff;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #d9defa;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+
+/* ---------- TAGS ---------- */
+
+.tag {
+  background: #e4ebff;
+  padding: 8px 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* ---------- BUTTONS & LINKS ---------- */
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #4c6ef5;
+  color: #fff;
+  text-decoration: none;
+  transition: background .2s;
+}
+
+.btn:hover {
+  background: #3253e0;
+}
+
+.link {
+  color: #294bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+  text-align: center;
+  padding: 18px;
+  background: #111827;
+  color: #eee;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width: 768px) {
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+}
