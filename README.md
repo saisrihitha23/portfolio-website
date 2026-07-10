@@ -88,10 +88,3 @@ This project can be used as:
 * A **resume showcase website**
 * A **frontend practice project**
 * A **mini project for college submissions**
-
-## Author
-
-Pavan Sai
-Frontend / Web Development Portfolio Project
-**Pavan Sai**
-Frontend / Web Development Portfolio Project
